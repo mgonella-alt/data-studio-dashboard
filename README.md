@@ -1,10 +1,10 @@
-# London Crime 2008–2016: BigQuery SQL Analysis
+# London Crime 2008–2016: BigQuery + Data Studio
 
 *Public sector · BigQuery SQL*
 
 Nine years of Metropolitan Police recorded crime for London's 32 boroughs and 4,835 neighbourhoods (LSOAs), aggregated in BigQuery: which crimes rose, which fell, where and when.
 
-**[Open the interactive dashboard](https://mgonella-alt.github.io/data-studio-dashboard/)** · [Findings deck (PDF)](deck/data-studio-dashboard-findings.pdf) · [PowerPoint](deck/data-studio-dashboard-findings.pptx)
+**[Open the interactive dashboard](https://mgonella-alt.github.io/data-studio-dashboard/)** · **[Data Studio report](https://datastudio.google.com/reporting/e47526f9-dc82-4a0c-a38f-0595080b198b/page/TlJ0C)** · [Findings deck (PDF)](deck/data-studio-dashboard-findings.pdf) · [PowerPoint](deck/data-studio-dashboard-findings.pptx)
 
 ![Dashboard screenshot](images/dashboard.png)
 
@@ -51,7 +51,11 @@ All aggregation runs in BigQuery against the public table `bigquery-public-data.
 
 ## Data Studio report
 
-A Google Data Studio version of the borough view is in preparation, built on the same aggregate (`data/datastudio_borough_year_long.csv`: 32 boroughs × 9 years, like-for-like). Its link will be added here once it is published.
+**[Open the Google Data Studio report](https://datastudio.google.com/reporting/e47526f9-dc82-4a0c-a38f-0595080b198b/page/TlJ0C)**
+
+The same BigQuery aggregate (`data/datastudio_borough_year_long.csv`: 32 boroughs × 9 years, like-for-like) loaded into a Google Sheet and built into a Data Studio report: a total scorecard, the yearly trend, all 32 boroughs ranked, and a borough drop-down that filters every chart.
+
+![Data Studio report](images/datastudio_report.png)
 
 ## Borough view
 
@@ -88,7 +92,7 @@ To rerun the SQL, paste any file from `sql/` into the BigQuery console (the data
 
 ## Tools
 
-Google BigQuery (SQL) · Python (pandas, NumPy) · Chart.js · PowerPoint (native, editable charts) · GitHub Pages
+Google BigQuery (SQL) · Google Data Studio · Python (pandas, NumPy) · Chart.js · PowerPoint (native, editable charts) · GitHub Pages
 
 ---
 Michael Gonella · Data Analytics Portfolio
