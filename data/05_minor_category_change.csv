@@ -1,0 +1,33 @@
+major_category,minor_category,crimes_2008,crimes_2016,change,change_pct,rank_increase
+Violence Against the Person,Harassment,43389,78676,35287,81.3,1
+Violence Against the Person,Common Assault,37356,64440,27084,72.5,2
+Violence Against the Person,Wounding/GBH,8701,23525,14824,170.4,3
+Theft and Handling,Theft From Shops,32857,46957,14100,42.9,4
+Theft and Handling,Other Theft Person,24453,34868,10415,42.6,5
+Theft and Handling,Motor Vehicle Interference & Tampering,3868,11438,7570,195.7,6
+Other Notifiable Offences,Other Notifiable,9491,15205,5714,60.2,7
+Theft and Handling,Other Theft,99280,103807,4527,4.6,8
+Violence Against the Person,Other violence,7721,10588,2867,37.1,9
+Theft and Handling,Theft/Taking of Pedal Cycle,15895,18001,2106,13.2,10
+Criminal Damage,Other Criminal Damage,17649,17633,-16,-0.1,11
+Other Notifiable Offences,Going Equipped,621,604,-17,-2.7,12
+Violence Against the Person,Murder,130,101,-29,-22.3,13
+Drugs,Other Drugs,373,319,-54,-14.5,14
+Sexual Offences,Rape,268,0,-268,-100.0,15
+Drugs,Drug Trafficking,4203,3392,-811,-19.3,16
+Violence Against the Person,Offensive Weapon,5961,5013,-948,-15.9,17
+Sexual Offences,Other Sexual,1005,0,-1005,-100.0,18
+Theft and Handling,Handling Stolen Goods,2466,1377,-1089,-44.2,19
+Robbery,Business Property,2964,1654,-1310,-44.2,20
+Fraud or Forgery,Other Fraud & Forgery,1485,0,-1485,-100.0,21
+Theft and Handling,Theft/Taking Of Motor Vehicle,28303,26366,-1937,-6.8,22
+Criminal Damage,Criminal Damage To Other Building,9011,6700,-2311,-25.6,23
+Fraud or Forgery,Counted per Victim,3840,0,-3840,-100.0,24
+Robbery,Personal Property,26663,20874,-5789,-21.7,25
+Burglary,Burglary in Other Buildings,31437,25289,-6148,-19.6,26
+Violence Against the Person,Assault with Injury,56586,50038,-6548,-11.6,27
+Criminal Damage,Criminal Damage To Dwelling,23519,13951,-9568,-40.7,28
+Burglary,Burglary in a Dwelling,56655,42996,-13659,-24.1,29
+Criminal Damage,Criminal Damage To Motor Vehicle,41693,25787,-15906,-38.2,30
+Theft and Handling,Theft From Motor Vehicle,76570,51319,-25251,-33.0,31
+Drugs,Possession Of Drugs,64228,35203,-29025,-45.2,32

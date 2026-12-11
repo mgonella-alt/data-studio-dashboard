@@ -1,0 +1,65 @@
+borough,major_category,crimes_2008
+Barking and Dagenham,Fraud or Forgery,205
+Barking and Dagenham,Sexual Offences,49
+Barnet,Fraud or Forgery,175
+Barnet,Sexual Offences,38
+Bexley,Fraud or Forgery,106
+Bexley,Sexual Offences,22
+Brent,Fraud or Forgery,157
+Brent,Sexual Offences,39
+Bromley,Fraud or Forgery,196
+Bromley,Sexual Offences,31
+Camden,Fraud or Forgery,123
+Camden,Sexual Offences,36
+Croydon,Fraud or Forgery,270
+Croydon,Sexual Offences,55
+Ealing,Fraud or Forgery,175
+Ealing,Sexual Offences,52
+Enfield,Fraud or Forgery,132
+Enfield,Sexual Offences,38
+Greenwich,Fraud or Forgery,107
+Greenwich,Sexual Offences,56
+Hackney,Fraud or Forgery,143
+Hackney,Sexual Offences,46
+Hammersmith and Fulham,Fraud or Forgery,91
+Hammersmith and Fulham,Sexual Offences,45
+Haringey,Fraud or Forgery,207
+Haringey,Sexual Offences,40
+Harrow,Fraud or Forgery,92
+Harrow,Sexual Offences,27
+Havering,Fraud or Forgery,179
+Havering,Sexual Offences,19
+Hillingdon,Fraud or Forgery,223
+Hillingdon,Sexual Offences,44
+Hounslow,Fraud or Forgery,183
+Hounslow,Sexual Offences,40
+Islington,Fraud or Forgery,85
+Islington,Sexual Offences,40
+Kensington and Chelsea,Fraud or Forgery,85
+Kensington and Chelsea,Sexual Offences,24
+Kingston upon Thames,Fraud or Forgery,65
+Kingston upon Thames,Sexual Offences,18
+Lambeth,Fraud or Forgery,137
+Lambeth,Sexual Offences,70
+Lewisham,Fraud or Forgery,262
+Lewisham,Sexual Offences,71
+Merton,Fraud or Forgery,111
+Merton,Sexual Offences,26
+Newham,Fraud or Forgery,323
+Newham,Sexual Offences,43
+Redbridge,Fraud or Forgery,284
+Redbridge,Sexual Offences,31
+Richmond upon Thames,Fraud or Forgery,37
+Richmond upon Thames,Sexual Offences,26
+Southwark,Fraud or Forgery,321
+Southwark,Sexual Offences,40
+Sutton,Fraud or Forgery,57
+Sutton,Sexual Offences,20
+Tower Hamlets,Fraud or Forgery,124
+Tower Hamlets,Sexual Offences,47
+Waltham Forest,Fraud or Forgery,236
+Waltham Forest,Sexual Offences,34
+Wandsworth,Fraud or Forgery,161
+Wandsworth,Sexual Offences,47
+Westminster,Fraud or Forgery,273
+Westminster,Sexual Offences,59
