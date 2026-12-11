@@ -1,4 +1,4 @@
-# London Crime 2008–2016: BigQuery + Data Studio
+# London Crime 2008–2016: BigQuery SQL Analysis
 
 *Public sector · BigQuery SQL*
 
@@ -48,6 +48,10 @@ All aggregation runs in BigQuery against the public table `bigquery-public-data.
 `analysis/p_crime.py` checks that the separate query outputs reconcile (borough, category and monthly totals all sum to the same yearly London totals) before building the dashboard.
 
 **Data quality found along the way:** Sexual Offences and Fraud or Forgery exist at LSOA level only for 2008, so a naive 2008 vs 2016 comparison understates the change; and the City of London has no LSOA-level records for 2008–2010 (query 01 needed `SAFE_DIVIDE` to avoid a division-by-zero error).
+
+## Data Studio report
+
+A Google Data Studio version of the borough view is in preparation, built on the same aggregate (`data/datastudio_borough_year_long.csv`: 32 boroughs × 9 years, like-for-like). Its link will be added here once it is published.
 
 ## Borough view
 

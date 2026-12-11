@@ -149,7 +149,7 @@ def crime():
         "Seasonality uses crimes per day for each month (adjusting for month length and leap years). Figures are police-recorded crime, not total crime; recording practice changed during the period.",
     ]
     return {
-        "slug": "data-studio-dashboard", "title": "London Crime 2008–2016: BigQuery + Data Studio",
+        "slug": "data-studio-dashboard", "title": "London Crime 2008–2016: BigQuery SQL Analysis",
         "eyebrow": "Public sector · BigQuery SQL",
         "lede": "Nine years of Metropolitan Police recorded crime for London's 32 boroughs and 4,835 neighbourhoods (LSOAs), aggregated in BigQuery: which crimes rose, which fell, where and when.",
         "source": "Metropolitan Police Service recorded crime by LSOA, via London Datastore; BigQuery public dataset bigquery-public-data.london_crime.crime_by_lsoa (Open Government Licence; queried 11 Dec 2026)",
